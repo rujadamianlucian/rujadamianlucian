@@ -1,13 +1,11 @@
-MSc Applied mathematics @UiB -- Neural Networks & Topology Optimization
+MSc Applied mathematics @UiB — nevrale nettverk og topologisk optimering
 
-- Applied ML: neural networks for topology optimization (MSc thesis)
-- Computational mechanics: FEM, PDE/ODE solvers, numerical methods
-- Optimization & data science: experiments, evaluation, and visualization in Python
+- Anvendt ML: nevrale nettverk for topologisk optimering (masteroppgave)
+- Beregningsmekanikk: FEM, PDE/ODE-løsere og numeriske metoder
+- Optimering og datavitenskap: eksperimenter, evaluering og visualisering i Python
 
-Featured Projects:
-  -
-  -
-  -
+## Utvalgte prosjekter
+- (kommer)
 
-Contacts:
-rujadamianlucian@gmail.com
+## Kontakt
+- E-post: rujadamianlucian@gmail.com
